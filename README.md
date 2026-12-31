@@ -1,9 +1,5 @@
-# Projects landing page
+# Mrgaj Ramchandran Iyer
 
-A static directory of selected GitHub projects with search, topic filters and repository link copying.
+Personal website covering experience, education, projects and technical skills. Project 04 includes a silent Slot Odds Lab demonstration with a text description and synthetic example data.
 
-Open [index.html](index.html) in a browser. No build or dependencies are required. Copy buttons appear when the browser provides clipboard access.
-
-For a local preview with Python 3, run `python3 -m http.server 8000 --bind 127.0.0.1` from this folder and visit <http://127.0.0.1:8000/>.
-
-The root `index.html` is ready for GitHub Pages from the root of `main`.
+Open `index.html` locally or serve this directory with `python3 -m http.server 8000 --bind 127.0.0.1`. No build is required. GitHub Pages serves the root of `main`.

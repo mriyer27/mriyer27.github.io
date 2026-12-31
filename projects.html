@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Four projects in forecasting, machine learning, customer behavior and source analysis, including the Slot Odds Lab demonstration.">
+<title>Projects | Mrgaj Ramchandran Iyer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">m.</span>Mrgaj Ramchandran Iyer</a>
+<nav class="navlinks" aria-label="Main navigation"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="projects.html" aria-current="page">Projects</a><a href="skills.html">Skills</a></nav></div></header>
+<main class="wrap" id="main">
+<div class="lead"><span class="eyebrow">Selected work / 01–04</span><h1>Projects</h1><div class="jump"><a class="text-link" href="#replenishment">01 Replenishment Lab ↓</a><a class="text-link" href="#hard-drive">02 Hard Drive Failure Prediction ↓</a><a class="text-link" href="#retention">03 Retention Lift Lab ↓</a><a class="text-link" href="#slot-odds-lab">04 Slot Odds Lab ↓</a></div></div><div class="tools" id="tools" hidden><div class="tool-row"><label class="search"><span>Find a project</span><input id="search" type="search" placeholder="Search projects or topics" autocomplete="off"></label><button class="reset" id="reset" type="button">Reset filters</button></div><div class="filters" role="group" aria-label="Filter by topic"><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="inventory" aria-pressed="false">Inventory</button><button type="button" data-filter="ml" aria-pressed="false">Machine learning</button><button type="button" data-filter="causal" aria-pressed="false">Causal inference</button><button type="button" data-filter="sources" aria-pressed="false">Source analysis</button></div></div>
+<p class="count" id="count" aria-live="polite">4 projects</p>
+<div class="projects" id="project-list">
+<article class="project" id="replenishment" data-category="inventory"><div class="num" aria-hidden="true">01</div><div><span class="label">Inventory</span><h3>Replenishment Lab</h3><p>Compared four weekly sales forecasts for 100 high-volume products using 541,909 UK retail invoice lines. Selected the best method over 12 validation weeks and tested it on the next 16 weeks.</p><p>The eight-week median reduced weighted absolute percentage error from 68.4% to 51.5% compared with using the previous week’s sales.</p><div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">DuckDB</span></div></div><div class="actions"><a class="repo" href="https://github.com/mriyer27/replenishment-lab">View repository &nearr;</a><button class="copy" type="button" data-url="https://github.com/mriyer27/replenishment-lab" aria-label="Copy Replenishment Lab repository link" hidden>Copy link</button></div></article>
+<article class="project" id="hard-drive" data-category="ml"><div class="num" aria-hidden="true">02</div><div><span class="label">Machine learning</span><h3>Hard Drive Failure Prediction</h3><p>In a three-person IST 707 team, I worked on predicting hard drive failures 30 days in advance.</p><p>Built the final LightGBM model to rank drives by 30-day failure risk using 89 features from 310M+ drive-days of Backblaze telemetry.</p><p>On unseen 2025 data, the model identified 69% of failures versus 52.5% for the standard reallocated-sector rule under the same weekly replacement budget.</p><div class="tags"><span class="tag">Python</span><span class="tag">LightGBM</span><span class="tag">scikit-learn</span></div></div><div class="actions"><a class="repo" href="https://github.com/tkatz123/IST-707-Group-Project">View repository &nearr;</a><button class="copy" type="button" data-url="https://github.com/tkatz123/IST-707-Group-Project" aria-label="Copy Hard Drive Failure Prediction repository link" hidden>Copy link</button></div></article>
+<article class="project" id="retention" data-category="causal"><div class="num" aria-hidden="true">03</div><div><span class="label">Causal inference</span><h3>Retention Lift Lab</h3><p>Analyzed a randomized email experiment with 64,000 customers. Over two weeks, email assignment increased the visit rate by 6.09 percentage points and the purchase rate by 0.50 points versus no email.</p><p>Compared two ways to allocate 4,800 emails among 24,000 held-out customers. The estimated visit lift differed by 0.21 percentage points, with a 95% interval from −0.20 to 0.61 points.</p><div class="tags"><span class="tag">Causal inference</span><span class="tag">Policy evaluation</span></div></div><div class="actions"><a class="repo" href="https://github.com/mriyer27/retention-lift-lab">View repository &nearr;</a><button class="copy" type="button" data-url="https://github.com/mriyer27/retention-lift-lab" aria-label="Copy Retention Lift Lab repository link" hidden>Copy link</button></div></article>
+<article class="project" id="slot-odds-lab" data-category="sources">
+<div class="num" aria-hidden="true">04</div><div class="demo-content">
+<span class="label">Source analysis · Silent demo · 49 seconds</span>
+<h3 id="slot-title">Slot Odds Lab</h3>
+<p>I matched 5,213 records from three publishers by studio and game title to build a searchable catalog of 3,500 listings across 28 studios. My dashboard traces conflicting return rates to the original records.</p><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Data validation</span></div><p class="demo-summary" id="demo-summary">Slot Odds Lab compares published return-to-player figures across sources and analyzes historical casino records. It does not predict future outcomes. The 20 observations in the demo log are <strong>synthetic example data</strong>.</p>
+  <video class="demo-player" width="2564" height="1502" controls playsinline preload="metadata"
+         aria-labelledby="slot-title" aria-describedby="demo-summary">
+    <source src="media/slot-odds-lab-demo.mp4" type="video/mp4">
+    <source src="media/slot-odds-lab-demo.mov" type="video/quicktime">
+    Your browser cannot play this video. Use the download link below.
+  </video>
+  <details class="demo-summary">
+    <summary>Text description of the silent demo</summary>
+    <p>The overview compares figures for the same game across publishers. With no difference allowed, 77 of 1,444 matched listings are flagged. The catalog shows how reported returns differ for individual titles.</p>
+    <p>A Connecticut chart breaks down changes in the share of wagers kept by casinos. It separates changes within each venue from shifts in how much people wagered at each venue.</p>
+    <p>The synthetic log shows 10 observations with no payout, four partial losses, two break-even results and four gains. The running total ends eight units below its starting point. The final screen lists the sources and explains their limitations.</p>
+  </details>
+  <a class="text-link" href="media/slot-odds-lab-demo.mov" download>Download the silent Slot Odds Lab demo (MOV, 13 MB)</a>
+</div></article></div><p class="empty" id="empty" hidden>No projects match those filters. Try another search or reset.</p>
+</main>
+<footer><div class="wrap foot"><span>© Mrgaj Ramchandran Iyer</span><div><a href="#top">Back to top ↑</a> · <a href="https://github.com/mriyer27">GitHub profile ↗</a></div></div></footer>
+<script>
+(()=>{const tools=document.getElementById("tools"),search=document.getElementById("search"),buttons=[...document.querySelectorAll("[data-filter]")],cards=[...document.querySelectorAll(".project")],count=document.getElementById("count"),empty=document.getElementById("empty");let filter="all";tools.hidden=false;
+const projects = cards.map(card => ({
+  card,
+  text: Array.from(card.querySelectorAll(".label, h3, p, .tag"), el => el.textContent)
+    .join(" ").toLowerCase()
+}));
+
+function update() {
+  const query = search.value.trim().toLowerCase();
+  let visible = 0;
+  for (const {card, text} of projects) {
+    const matchesTopic = filter === "all" || card.dataset.category === filter;
+    card.hidden = !matchesTopic || !text.includes(query);
+    if (card.hidden) card.querySelector("video")?.pause();
+    if (!card.hidden) visible++;
+  }
+  count.textContent = visible + (visible === 1 ? " project" : " projects");
+  empty.hidden = visible !== 0;
+}
+buttons.forEach(button=>button.addEventListener("click",()=>{filter=button.dataset.filter;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));update()}));search.addEventListener("input",update);document.getElementById("reset").addEventListener("click",()=>{filter="all";search.value="";buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter==="all")));update();search.focus()});
+if(navigator.clipboard){document.querySelectorAll(".copy").forEach(button=>{button.hidden=false;button.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(button.dataset.url);button.textContent="Copied";setTimeout(()=>button.textContent="Copy link",2000)}catch(e){button.textContent="Unable to copy";setTimeout(()=>button.textContent="Copy link",2000)}})})}
+document.querySelectorAll(".jump a").forEach(link=>link.addEventListener("click",()=>{filter="all";search.value="";buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter==="all")));update()}));
+})();
+</script>
+
+</body></html>
